@@ -8,6 +8,7 @@ namespace CowsNBullsForms
         {
             InitializeComponent();
         }
+        //
         // a 4 digit number is generated (Cow Bull Num)
         // can't start with 0 and has no repeating digits
         // the user enters a number
