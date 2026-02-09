@@ -41,42 +41,47 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(12, 409);
+            pictureBox1.Location = new Point(22, 873);
+            pictureBox1.Margin = new Padding(6, 6, 6, 6);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(140, 156);
+            pictureBox1.Size = new Size(260, 333);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
-            pictureBox2.Location = new Point(158, 409);
+            pictureBox2.Location = new Point(293, 873);
+            pictureBox2.Margin = new Padding(6, 6, 6, 6);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(140, 156);
+            pictureBox2.Size = new Size(260, 333);
             pictureBox2.TabIndex = 0;
             pictureBox2.TabStop = false;
             // 
             // pictureBox3
             // 
-            pictureBox3.Location = new Point(450, 409);
+            pictureBox3.Location = new Point(565, 874);
+            pictureBox3.Margin = new Padding(6, 6, 6, 6);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(140, 156);
+            pictureBox3.Size = new Size(260, 333);
             pictureBox3.TabIndex = 0;
             pictureBox3.TabStop = false;
             // 
             // pictureBox4
             // 
-            pictureBox4.Location = new Point(304, 409);
+            pictureBox4.Location = new Point(837, 874);
+            pictureBox4.Margin = new Padding(6, 6, 6, 6);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(140, 156);
+            pictureBox4.Size = new Size(260, 333);
             pictureBox4.TabIndex = 0;
             pictureBox4.TabStop = false;
             // 
             // btnCheck
             // 
             btnCheck.Font = new Font("Segoe UI Symbol", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnCheck.Location = new Point(143, 320);
+            btnCheck.Location = new Point(266, 683);
+            btnCheck.Margin = new Padding(6, 6, 6, 6);
             btnCheck.Name = "btnCheck";
-            btnCheck.Size = new Size(301, 83);
+            btnCheck.Size = new Size(559, 177);
             btnCheck.TabIndex = 1;
             btnCheck.Text = "Check";
             btnCheck.UseVisualStyleBackColor = true;
@@ -84,14 +89,15 @@
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(620, 573);
+            ClientSize = new Size(1151, 1222);
             Controls.Add(btnCheck);
             Controls.Add(pictureBox4);
             Controls.Add(pictureBox3);
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);
+            Margin = new Padding(6, 6, 6, 6);
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();

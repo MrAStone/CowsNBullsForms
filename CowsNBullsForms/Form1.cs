@@ -28,10 +28,13 @@ namespace CowsNBullsForms
 
         private void btnCheck_Click(object sender, EventArgs e)
         {
+            
             pictureBox1.Image = Image.FromFile("bulls.gif");
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox2.Image = Image.FromFile("cow.gif");
-            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+          
+            PictureBox[] pictures = { pictureBox1, pictureBox2, pictureBox3, pictureBox4 };
+            pictures[1].Image = Image.FromFile("cow.gif");
+            pictures[1].SizeMode = PictureBoxSizeMode.StretchImage;
         }
 
         private void setCowBullNum()
